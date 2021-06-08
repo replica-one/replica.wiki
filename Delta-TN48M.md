@@ -6,17 +6,12 @@
 
 ## Building
 
-To build firmware for the TN48M using Replica.one first clone the main repository:
-
-```
-~ $ git clone --recursive https://github.com/replica-one/replica.git
-~ $ cd replica
-```
+To build firmware for the TN48M using Replica.one first clone the main repository as described in `docs/QUICKSTART.md`.
 
 Next, invoke the build process using `make`:
 
 ```
-~/replica $ make DOCKER_BUILDKIT=1 CTARGET=aarch64-unknown-linux-gnu package_tn48m
+make DOCKER_BUILDKIT=1 CTARGET=aarch64-unknown-linux-gnu package_tn48m
 ```
 
 ## Firmware
