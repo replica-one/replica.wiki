@@ -23,7 +23,7 @@ Next, invoke the build process using `make`:
 
 Upon successful build the `output/` directory will contain:
 
-`gentoo-arm64-raspberry-rpi4.img.xz` — XZ compressed raw firmware disk image
+* `gentoo-arm64-raspberry-rpi4.img.xz` — XZ compressed raw firmware disk image
 
 ## Flashing
 
