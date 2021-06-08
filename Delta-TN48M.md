@@ -37,4 +37,5 @@ Below you may find a sample recording for flashing the Replica.one firmware:
 
 ## Additional resources
 
-1. [Dent project website](https://dent.dev/)
+1. [ONIE installer User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html)
+2. [Dent project website](https://dent.dev/)
