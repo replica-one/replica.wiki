@@ -27,7 +27,7 @@ The `output/gentoo-arm64-raspberry-rpi4.img.xz` image contains a pre-formatted r
 **WARNING: possible data loss! Make sure you write to the correct disk device.**
 
 ```
-~/replica $ xz -T0 --stdout ./output/gentoo-arm64-raspberry-rpi4.img.xz | dd of=/dev/sd<X> bs=4M
+$ xz -T0 --stdout ./output/gentoo-arm64-raspberry-rpi4.img.xz | dd of=/dev/sd<X> bs=4M
 0+4809 records in
 0+4809 records out
 312468156 bytes (312 MB, 298 MiB) copied, 26.7969 s, 11.7 MB/s
