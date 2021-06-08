@@ -1,6 +1,3 @@
-Raspberry Pi 4
-==============
-
 ## Introduction
 
 **Raspberry Pi 4** is a small single-board computer featuring a 1.5 GHz 64-bit quad core ARM Cortex-A72 processor, on-board 802.11ac Wi-Fi, Bluetooth 5, gigabit Ethernet, four USB ports, and two micro HDMI (HDMI Type D) ports for up to 4K resolution.
