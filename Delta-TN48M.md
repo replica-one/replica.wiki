@@ -6,7 +6,7 @@
 
 ## Building
 
-To build firmware for the TN48M using Replica.one first clone the main repository as described in `docs/QUICKSTART.md`.
+To build firmware for the TN48M using Replica.one, first clone the main repository as described in `docs/QUICKSTART.md`.
 
 Next, invoke the build process using `make`:
 
@@ -16,7 +16,7 @@ make DOCKER_BUILDKIT=1 CTARGET=aarch64-unknown-linux-gnu package_tn48m
 
 ## Firmware
 
-Upon successful build the `output/` directory will contain:
+A successful build will generate the following files in the `output/` directory:
 
 * `gentoo-arm64-delta-tn48m-onie.img` — ONIE-compatible firmware disk image
 * `gentoo-arm64-delta-tn48m-rootfs.tar.gz` — a snapshot of the root filesystem for debugging purposes
@@ -24,9 +24,9 @@ Upon successful build the `output/` directory will contain:
 
 ## Flashing
 
-The `output/gentoo-arm64-delta-tn48m-onie.img` raw disk image is pre-formatted and may be copied over onto a flash drive for easy installation using ONIE installer.
+The `output/gentoo-arm64-delta-tn48m-onie.img` raw disk image is pre-formatted and can be copied over onto a flash drive for easy installation using the ONIE installer.
 
-Below you may find a sample recording for flashing the Replica.one firmware:
+The recording below shows the procedure for flashing the Replica.one firmware:
 
 [![asciicast](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP.svg)](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP)
 
