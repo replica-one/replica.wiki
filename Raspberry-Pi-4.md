@@ -1,12 +1,12 @@
 ## Introduction
 
-**Raspberry Pi 4** is a small single-board computer featuring a 1.5 GHz 64-bit quad core ARM Cortex-A72 processor, on-board 802.11ac Wi-Fi, Bluetooth 5, gigabit Ethernet, four USB ports, and two micro HDMI (HDMI Type D) ports for up to 4K resolution.
+**Raspberry Pi 4** is a small single-board computer featuring a 1.5 GHz 64-bit quad-core ARM Cortex-A72 processor, on-board 802.11ac Wi-Fi, Bluetooth 5, gigabit Ethernet, four USB ports, and two micro HDMI (HDMI Type D) ports for up to 4K resolution.
 
 <img src="https://i.imgur.com/WE65XYU.png" width="400"/>
 
 ## Building
 
-To build firmware for the TN48M using Replica.one first clone the main repository as described in `docs/QUICKSTART.md`.
+To build firmware for the Raspberry Pi 4 using Replica.one, first clone the main repository as described in `docs/QUICKSTART.md`.
 
 Next, invoke the build process using `make`:
 
@@ -16,13 +16,13 @@ make DOCKER_BUILDKIT=1 CTARGET=aarch64-unknown-linux-gnu package_rpi4
 
 ## Firmware
 
-Upon successful build the `output/` directory will contain:
+A successful build will generate the following files in the `output/` directory:
 
 * `gentoo-arm64-raspberry-rpi4.img.xz` — XZ compressed raw firmware disk image
 
 ## Flashing
 
-The `output/gentoo-arm64-raspberry-rpi4.img.xz` image contains a pre-formatted raw disk image that may be flashed directly onto an microSD card:
+The `output/gentoo-arm64-raspberry-rpi4.img.xz` image contains a pre-formatted raw disk image that you can flash directly onto a microSD card:
 
 **WARNING: possible data loss! Make sure you write to the correct disk device.**
 
@@ -35,12 +35,11 @@ $ xz -T0 --stdout ./output/gentoo-arm64-raspberry-rpi4.img.xz | dd of=/dev/sd<X>
 
 where `<X>` corresponds to a block device on the host.
 
-Below you may find a sample recording for preparing the microSD card:
+The recording below shows the procedure for preparing the microSD card:
 
 [![asciicast](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP.svg)](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP)
 
 ## Additional resources
 
 1. [Gentoo Wiki article](https://wiki.gentoo.org/wiki/Raspberry_Pi4_64_Bit_Install)
-2. [Arch Linux page](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-4) 
-
+2. [Arch Linux page](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-4)
