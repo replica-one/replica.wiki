@@ -26,11 +26,11 @@ A successful build will generate the following files in the `output/` directory:
 
 The `output/gentoo-arm64-delta-tn48m-onie.img` raw disk image is pre-formatted and can be copied over onto a flash drive for easy installation using the ONIE installer.
 
+## Additional resources
+
+* [ONIE installer User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html)
+* [Dent project website](https://dent.dev/)
+
 The recording below shows the procedure for flashing the Replica.one firmware:
 
 [![asciicast](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP.svg)](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP)
-
-## Additional resources
-
-1. [ONIE installer User Guide](https://opencomputeproject.github.io/onie/user-guide/index.html)
-2. [Dent project website](https://dent.dev/)
