@@ -35,11 +35,15 @@ $ xz -T0 --stdout ./output/gentoo-arm64-raspberry-rpi4.img.xz | dd of=/dev/sd<X>
 
 where `<X>` corresponds to a block device on the host.
 
-The recording below shows the procedure for preparing the microSD card:
-
-[![asciicast](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP.svg)](https://asciinema.org/a/e23ODLcEI4ogxUbBIIVZfKVqP)
-
 ## Additional resources
 
-1. [Gentoo Wiki article](https://wiki.gentoo.org/wiki/Raspberry_Pi4_64_Bit_Install)
-2. [Arch Linux page](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-4)
+* [Gentoo Wiki article](https://wiki.gentoo.org/wiki/Raspberry_Pi4_64_Bit_Install)
+* [Arch Linux page](https://archlinuxarm.org/platforms/armv8/broadcom/raspberry-pi-4)
+
+The recording below shows the procedure for preparing the microSD card:
+
+[![asciicast](https://asciinema.org/a/r3GI8saeIQgm1OwBugDB7qBAO.svg)](https://asciinema.org/a/r3GI8saeIQgm1OwBugDB7qBAO)
+
+And lastly the recording below shows the entire boot process:
+
+[![asciicast](https://asciinema.org/a/WP0cUQfWHp5XTAgoHnkzShm05.svg)](https://asciinema.org/a/WP0cUQfWHp5XTAgoHnkzShm05)
