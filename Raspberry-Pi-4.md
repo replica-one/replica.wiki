@@ -11,8 +11,12 @@ To build firmware for the Raspberry Pi 4 using Replica.one, first clone the main
 Next, invoke the build process using `make`:
 
 ```
-make DOCKER_BUILDKIT=1 CTARGET=aarch64-unknown-linux-gnu package_rpi4
+make CTARGET=aarch64-unknown-linux-gnu package_rpi4
 ```
+
+Sample (cached) build can be seen here:
+
+[![asciicast](https://asciinema.org/a/FHpUDNsCx41dncQ0ciUyPJzyj.svg)](https://asciinema.org/a/FHpUDNsCx41dncQ0ciUyPJzyj)
 
 ## Firmware
 
